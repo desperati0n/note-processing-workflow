@@ -1,0 +1,21 @@
+# Raw 原始文件 (处理完后可删除)
+raw/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 临时文件
+*.tmp
+*.bak
+~$*
+
+# Obsidian
+.obsidian/
+.trash/
+
+# 大型媒体文件 (可选排除)
+# *.mp4
+# *.avi
+# *.mov
